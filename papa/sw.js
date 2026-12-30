@@ -1,6 +1,6 @@
 // Carnet de salle : fonctionne hors ligne.
 // Change VERSION à chaque mise à jour de l'appli pour que les téléphones la récupèrent.
-const VERSION = 'carnet-papa-v1.1';
+const VERSION = 'carnet-papa-v1.3';
 const PREFIX = 'carnet-papa-';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest',

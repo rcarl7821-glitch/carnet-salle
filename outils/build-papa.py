@@ -10,8 +10,10 @@ extra = [
     {"id": "tractions-australiennes-poignees", "name": "Tractions australiennes (poignées à la corde)", "mu": "Dos", "eq": "P", "mode": "b"},
     {"id": "tractions-aidees", "name": "Tractions aidées", "mu": "Dos", "eq": "M", "mode": "a"},
     {"id": "abdos", "name": "Abdos", "mu": "Abdos", "eq": "P", "mode": "b"},
+    {"id": "tennis", "name": "Tennis", "mu": "Sport", "eq": "X", "mode": "s"},
+    {"id": "velo-exterieur", "name": "Vélo (extérieur)", "mu": "Sport", "eq": "X", "mode": "s"},
 ]
-mine = ["velo-salle", "developpe-incline", "abdos", "pompes", "tractions-australiennes-poignees", "tractions-aidees", "marche-tapis"]
+mine = ["velo-salle", "developpe-incline", "abdos", "pompes", "tractions-australiennes-poignees", "tractions-aidees", "marche-tapis", "tennis", "velo-exterieur"]
 old = "const PROFILE={key:'carnet-salle.v1',file:'carnet-salle',mine:null,extra:[]};"
 assert src.count(old) == 1
 new = "const PROFILE={key:'carnet-papa.v1',file:'carnet-papa',mine:%s,extra:%s};" % (
